@@ -5,6 +5,7 @@ description = "MAD2 - TTAD Subject"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "matplotlib>=3.11.2",
     "numpy>=2.0",
     "pandas>=3.1.2",
 ]
